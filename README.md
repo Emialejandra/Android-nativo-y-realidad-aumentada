@@ -229,11 +229,11 @@ Las siguientes imágenes documentan la configuración, el desarrollo, la compila
 
 **Segunda pantalla**
 
-<img src="./evidencias/nativa_pantalla_segunda.jpeg" width="450" alt="Segunda pantalla de la aplicación nativa">
+<img src="./evidencias/nativa_pantalla_secundaria.jpeg" width="450" alt="Segunda pantalla de la aplicación nativa">
 
 **Compilación exitosa**
 
-<img src="./evidencias/nativa_compilacion_successfull.jpeg" width="450" alt="Compilación exitosa de la aplicación nativa">
+<img src="./evidencias/nativa_compilacion_successful.jpeg" width="450" alt="Compilación exitosa de la aplicación nativa">
 
 **Prueba del saludo**
 

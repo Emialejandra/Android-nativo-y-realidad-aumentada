@@ -1,7 +1,5 @@
-# Taller 01 — Android nativo y realidad aumentada
+# Android nativo y realidad aumentada
 
-**Escuela Politécnica Nacional**  
-**Asignatura:** Desarrollo de Aplicaciones Móviles  
 **Tema:** Desarrollo nativo con Kotlin y realidad aumentada con ARCore.
 
 ## 1. Descripción del proyecto
@@ -37,16 +35,18 @@ Taller_01/
 │   └── app-ar.apk
 │
 ├── evidencias/
-│   ├── nativa_principal.png
-│   ├── nativa_segunda_pantalla.png
-│   ├── nativa_compilacion.png
-│   ├── ar_codigo_bienvenida.png
-│   ├── ar_codigo_excepciones.png
-│   ├── ar_codigo_configuracion.png
-│   ├── ar_compilacion.png
-│   ├── ar_emulador_configuracion.png
-│   ├── ar_fatal_exception.png
-│   └── ar_proyecto.png
+│   ├── nativa_pantalla_principal.jpeg
+│   ├── nativa_pantalla_segunda.jpeg
+│   ├── nativa_compilacion_successfull.jpeg
+│   ├── nativa_saludo.jpeg
+│   ├── ar_cod_bienvenida.jpeg
+│   ├── ar_cod_excepciones.jpeg
+│   ├── ar_emulador_configuracion.jpeg
+│   ├── ar_compilacion.jpeg
+│   ├── ar_mensaje_error.jpeg
+│   ├── ar_aplicacion_nativa.jpeg
+│   ├── ar_fatal_exception.jpeg
+│   └── ar_proyecto.jpeg
 │
 └── README.md
 ```

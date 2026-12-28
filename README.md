@@ -225,57 +225,55 @@ Las siguientes imágenes documentan la configuración, el desarrollo, la compila
 
 **Pantalla principal**
 
-![Pantalla principal de la aplicación nativa](./evidencias/nativa_pantalla_principal.jpeg)
+<img src="./evidencias/nativa_pantalla_principal.jpeg" width="450" alt="Pantalla principal de la aplicación nativa">
 
 **Segunda pantalla**
 
-![Segunda pantalla de la aplicación nativa](./evidencias/nativa_pantalla_segunda.jpeg)
+<img src="./evidencias/nativa_pantalla_segunda.jpeg" width="450" alt="Segunda pantalla de la aplicación nativa">
 
 **Compilación exitosa**
 
-![Compilación de la aplicación nativa](./evidencias/nativa_compilacion_successfull.jpeg)
+<img src="./evidencias/nativa_compilacion_successfull.jpeg" width="450" alt="Compilación exitosa de la aplicación nativa">
 
 **Prueba del saludo**
 
-![Prueba del saludo en la aplicación nativa](./evidencias/nativa_saludo.jpeg)
+<img src="./evidencias/nativa_saludo.jpeg" width="450" alt="Prueba del saludo en la aplicación nativa">
 
 ### 8.2. Aplicación de realidad aumentada con ARCore
 
 **Código de personalización: mensaje de bienvenida**
 
-![Código del mensaje de bienvenida](./evidencias/ar_cod_bienvenida.jpeg)
+<img src="./evidencias/ar_cod_bienvenida.jpeg" width="450" alt="Código del mensaje de bienvenida">
 
 **Código de personalización: manejo de excepciones**
 
-![Código de manejo de excepciones](./evidencias/ar_cod_excepciones.jpeg)
+<img src="./evidencias/ar_cod_excepciones.jpeg" width="450" alt="Código de manejo de excepciones">
 
 **Configuración del emulador**
 
-![Configuración del emulador](./evidencias/ar_emulador_configuracion.jpeg)
+<img src="./evidencias/ar_emulador_configuracion.jpeg" width="450" alt="Configuración del emulador">
 
 **Compilación del proyecto ARCore**
 
-![Compilación del proyecto ARCore](./evidencias/ar_compilacion.jpeg)
+<img src="./evidencias/ar_compilacion.jpeg" width="450" alt="Compilación del proyecto ARCore">
 
 **Mensaje de error durante las pruebas**
 
-![Mensaje de error durante la ejecución](./evidencias/ar_mensaje_error.jpeg)
+<img src="./evidencias/ar_mensaje_error.jpeg" width="450" alt="Mensaje de error durante las pruebas">
 
 **Registro de FatalException en Logcat**
 
-![Error FatalException de ARCore](./evidencias/ar_fatal_exception.jpeg)
+<img src="./evidencias/ar_fatal_exception.jpeg" width="450" alt="Error FatalException de ARCore">
 
 **Estructura del proyecto ARCore**
 
-![Estructura del proyecto ARCore](./evidencias/ar_proyecto.jpeg)
+<img src="./evidencias/ar_proyecto.jpeg" width="450" alt="Estructura del proyecto ARCore">
 
 ### 8.3. Evidencia complementaria
 
 **Captura adicional de la aplicación nativa**
 
-![Evidencia adicional de la aplicación nativa](./evidencias/ar_aplicacion_nativa.jpeg)
-
-
+<img src="./evidencias/ar_aplicacion_nativa.jpeg" width="450" alt="Evidencia adicional de la aplicación nativa">
 ---
 
 **Nota:** La aplicación nativa fue desarrollada y ejecutada correctamente. El proyecto ARCore fue personalizado y compilado, pero su ejecución quedó limitada por el problema técnico documentado de inicialización de cámara en el emulador.

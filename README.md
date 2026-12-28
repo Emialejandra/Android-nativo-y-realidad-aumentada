@@ -217,17 +217,63 @@ Una aplicación para empresas inmobiliarias que permita visualizar muebles y ele
 
 Los clientes podrían observar cómo quedarían los productos dentro de una habitación antes de comprarlos, facilitando la toma de decisiones y mejorando la experiencia de compra.
 
-## 8. Evidencias
+## 8. Evidencias del desarrollo
 
-Las capturas del proceso de desarrollo se encuentran en la carpeta `evidencias/`.
+Las siguientes imágenes documentan la configuración, el desarrollo, la compilación y las pruebas realizadas en ambas aplicaciones.
 
-Incluyen:
+### 8.1. Aplicación Android nativa
 
-- Pantallas de la aplicación nativa.
-- Compilación de las dos aplicaciones.
-- Personalización del código Hello AR.
-- Configuración del emulador.
-- Diagnóstico del error de ejecución de ARCore.
+**Pantalla principal**
+
+![Pantalla principal de la aplicación nativa](./evidencias/nativa_pantalla_principal.jpeg)
+
+**Segunda pantalla**
+
+![Segunda pantalla de la aplicación nativa](./evidencias/nativa_pantalla_segunda.jpeg)
+
+**Compilación exitosa**
+
+![Compilación de la aplicación nativa](./evidencias/nativa_compilacion_successfull.jpeg)
+
+**Prueba del saludo**
+
+![Prueba del saludo en la aplicación nativa](./evidencias/nativa_saludo.jpeg)
+
+### 8.2. Aplicación de realidad aumentada con ARCore
+
+**Código de personalización: mensaje de bienvenida**
+
+![Código del mensaje de bienvenida](./evidencias/ar_cod_bienvenida.jpeg)
+
+**Código de personalización: manejo de excepciones**
+
+![Código de manejo de excepciones](./evidencias/ar_cod_excepciones.jpeg)
+
+**Configuración del emulador**
+
+![Configuración del emulador](./evidencias/ar_emulador_configuracion.jpeg)
+
+**Compilación del proyecto ARCore**
+
+![Compilación del proyecto ARCore](./evidencias/ar_compilacion.jpeg)
+
+**Mensaje de error durante las pruebas**
+
+![Mensaje de error durante la ejecución](./evidencias/ar_mensaje_error.jpeg)
+
+**Registro de FatalException en Logcat**
+
+![Error FatalException de ARCore](./evidencias/ar_fatal_exception.jpeg)
+
+**Estructura del proyecto ARCore**
+
+![Estructura del proyecto ARCore](./evidencias/ar_proyecto.jpeg)
+
+### 8.3. Evidencia complementaria
+
+**Captura adicional de la aplicación nativa**
+
+![Evidencia adicional de la aplicación nativa](./evidencias/ar_aplicacion_nativa.jpeg)
 
 
 ---

@@ -229,15 +229,6 @@ Incluyen:
 - Configuración del emulador.
 - Diagnóstico del error de ejecución de ARCore.
 
-## 9. Video demostrativo
-
-**Enlace al video:** [PEGAR AQUÍ EL ENLACE DEL VIDEO]
-
-El video debe tener una duración máxima de dos minutos y mostrar las aplicaciones, sus funcionalidades, la compilación y, en el caso de ARCore, la evidencia alternativa de diagnóstico.
-
-## 10. Repositorio
-
-**GitHub:** https://github.com/Emialejandra/Android-nativo-y-realidad-aumentada.git
 
 ---
 
